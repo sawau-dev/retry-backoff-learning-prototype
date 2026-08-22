@@ -1,4 +1,4 @@
-# Retry & Backoff Learning Prototyp
+# Retry & Backoff Learning Prototype
 
 A Days 1–2 learning prototype for the Meridian Pivot sprint.
 
