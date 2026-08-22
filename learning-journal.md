@@ -1,4 +1,4 @@
-# Learning & Blocker Journa
+# Learning & Blocker Journal
 
 ## Tool
 Tenacity - Retry and Backoff
